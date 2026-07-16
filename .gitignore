@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+launcher-*.log
+latest.pid
+.DS_Store
